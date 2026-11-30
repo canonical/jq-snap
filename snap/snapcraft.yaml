@@ -2,6 +2,7 @@ name: jq
 base: core24
 version: '1.8.2'
 summary: Command-line JSON processor
+title: jq
 description: |
   jq is a lightweight and flexible command-line JSON processor.
   jq is developed by the jq project: https://github.com/jqlang/jq
